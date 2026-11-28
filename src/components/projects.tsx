@@ -24,7 +24,7 @@ export default function Projects() {
                     autoAlpha: 0,
                     duration: 0.5,
                     ease: 'power3.out',
-                    scrollTrigger: { trigger: '[data-title]', start: 'top 99%', once: true },
+                    scrollTrigger: { trigger: '[data-title]', start: 'top 40%', once: true },
                 });
 
                 // Tarjetas: ScrollTrigger.batch agrupa las que entran a la vez,
@@ -32,7 +32,7 @@ export default function Projects() {
                 gsap.set('[data-card]', { autoAlpha: 0, y: 40, scale: 0.97 });
 
                 ScrollTrigger.batch('[data-card]', {
-                    start: 'top 99%',
+                    start: 'top 80%',
                     once: true,
                     onEnter: (batch) =>
                         gsap.to(batch, {
