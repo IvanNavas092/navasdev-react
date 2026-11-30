@@ -1,3 +1,4 @@
+
 import { useRef } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -20,30 +21,38 @@ export default function Projects() {
             mm.add('(prefers-reduced-motion: no-preference)', () => {
                 // Título
                 gsap.from('[data-title]', {
-                    y: 30,
+                    y: 20,
                     autoAlpha: 0,
-                    duration: 0.5,
+                    duration: 0.6,
                     ease: 'power3.out',
-                    scrollTrigger: { trigger: '[data-title]', start: 'top 40%', once: true },
+                    scrollTrigger: {
+                        trigger: '[data-title]',
+                        start: 'top 90%',
+                        once: true,
+                    },
                 });
 
-                // Tarjetas: ScrollTrigger.batch agrupa las que entran a la vez,
-                // así en móvil (1 columna) animan una a una y en desktop por filas
-                gsap.set('[data-card]', { autoAlpha: 0, y: 40, scale: 0.97 });
+                // Tarjetas
+                gsap.set('[data-card]', {
+                    autoAlpha: 0,
+                    y: 25,
+                    scale: 0.98,
+                });
 
                 ScrollTrigger.batch('[data-card]', {
-                    start: 'top 80%',
+                    start: 'top 95%',
                     once: true,
-                    onEnter: (batch) =>
+                    onEnter: (batch) => {
                         gsap.to(batch, {
                             autoAlpha: 1,
                             y: 0,
                             scale: 1,
-                            duration: 0.5,
+                            duration: 0.65,
                             ease: 'power3.out',
-                            stagger: 0.15,
+                            stagger: 0.07,
                             overwrite: true,
-                        }),
+                        });
+                    },
                 });
             });
 

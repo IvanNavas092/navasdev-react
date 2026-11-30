@@ -22,7 +22,7 @@ export default function Hero() {
             {/* izquierda */}
             <div className="flex flex-col gap-8 md:justify-between md:gap-6">
                 <div className="flex flex-col gap-4">
-                    <h1 className="archivo-black w-min text-white uppercase font-extrabold leading-[0.88] tracking-tighter text-[clamp(2.5rem,13vw,100px)] md:text-[clamp(2.5rem,7vw,100px)]">
+                    <h1 className="archivo-black w-min text-white uppercase font-extrabold leading-[0.88] tracking-tighter text-[clamp(2rem,11vw,100px)] md:text-[clamp(2.5rem,7vw,100px)]">
                         {t('software-developer')}
                     </h1>
 

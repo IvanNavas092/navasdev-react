@@ -39,36 +39,6 @@ export default function BoxProject({ project }: BoxProjectProps) {
         };
     }, []);
 
-    // Animación GSAP
-    useEffect(() => {
-        const element = projectBox.current;
-
-        if (!element) return;
-
-        const animation = gsap.fromTo(
-            element,
-            {
-                opacity: 0,
-                y: 50,
-            },
-            {
-                opacity: 1,
-                y: 0,
-                duration: 0.8,
-                ease: 'power2.out',
-                scrollTrigger: {
-                    trigger: element,
-                    start: 'top 90%',
-                    toggleActions: 'play none none none',
-                },
-            }
-        );
-
-        return () => {
-            animation.scrollTrigger?.kill();
-            animation.kill();
-        };
-    }, []);
 
     // Abrir overlay en móvil
     const toggleOverlay = () => {
@@ -111,7 +81,7 @@ export default function BoxProject({ project }: BoxProjectProps) {
 
                 {/* Overlay */}
                 <div
-                    className={`z-30 absolute inset-0  bg-white/10 backdrop-blur-lg transition-all duration-300 flex flex-col justify-center items-center p-4 sm:p-6 lg:p-4 overflow-y-auto ${overlayClasses}`}
+                    className={`z-30 absolute inset-0 bg-white/10 max-md:bg-black/65 backdrop-blur-lg transition-all duration-500 flex flex-col justify-center items-center p-4 sm:p-6 lg:p-4 overflow-y-auto ${overlayClasses}`}
                 >
                     <div className="w-full max-h-full flex p-4 flex-col items-center space-y-2">
 
@@ -131,7 +101,7 @@ export default function BoxProject({ project }: BoxProjectProps) {
                                     viewBox="0 0 24 24"
                                     strokeWidth="1.5"
                                     stroke="currentColor"
-                                    className="w-6 mb-3 group-hover/title:text-[var(--font-first-color)]"
+                                    className="w-6 mb-3 group-hover/title:text-(--font-first-color)"
                                 >
                                     <path
                                         strokeLinecap="round"
