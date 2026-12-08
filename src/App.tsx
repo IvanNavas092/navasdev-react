@@ -14,11 +14,12 @@ function App() {
           cursorSize={100}
           persistence={0.75}
           autoDemo
-          autoSpeed={0.5}
-          autoIntensity={2.2}
+          autoSpeed={0.35}
+          autoIntensity={1.5}
           intensity={1}
+          maxDevicePixelRatio={1.5}
           viscosity={0}
-          resolution={0.5}
+          resolution={0.35}
           clickBurst
           bounceEdges={false}
           intro
